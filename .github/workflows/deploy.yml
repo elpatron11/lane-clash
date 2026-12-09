@@ -22,7 +22,7 @@ jobs:
       - name: Extract game
         run: |
           mkdir -p extracted site
-          unzip -q Lane-Clash-Optimized.zip -d extracted
+          unzip -q Lane-Clash-Latest.zip -d extracted
           entry=$(find extracted -name index.html -type f | sort | head -n 1)
           test -n "$entry"
           cp -a "$(dirname "$entry")/." site/
